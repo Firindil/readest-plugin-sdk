@@ -92,3 +92,23 @@ export {
 } from './utils/index.js';
 
 export type { ValidationResult } from './utils/index.js';
+
+// Re-export loader classes and types
+export {
+  PluginRegistry,
+  createSandboxedAPI,
+  PermissionDeniedError,
+  PluginLoader,
+} from './loader/index.js';
+
+export type {
+  PluginEntry,
+  PluginState,
+  PluginRegistryEvents,
+  HostAPIProvider,
+  DiscoveredPlugin,
+  PluginLoadOptions,
+  ModuleLoader,
+  ManifestReader,
+  DirectoryScanner,
+} from './loader/index.js';
