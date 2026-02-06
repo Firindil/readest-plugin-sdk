@@ -112,3 +112,26 @@ export type {
   ManifestReader,
   DirectoryScanner,
 } from './loader/index.js';
+
+// Re-export API implementations
+export {
+  CommandAPIImpl,
+  SettingsAPIImpl,
+  StorageAPIImpl,
+  BookAPIImpl,
+  AnnotationAPIImpl,
+  UIAPIImpl,
+  SidecarAPIImpl,
+} from './api/index.js';
+
+export type {
+  SettingsPersistCallback,
+  FileSystem,
+  BookDataProvider,
+  AnnotationDataProvider,
+  UIHost,
+  RegisteredPanel,
+  ProcessSpawner,
+  SpawnedProcess,
+  SidecarConfig,
+} from './api/index.js';
