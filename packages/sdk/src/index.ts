@@ -135,3 +135,39 @@ export type {
   SpawnedProcess,
   SidecarConfig,
 } from './api/index.js';
+
+// Re-export React components
+export {
+  PluginPanel,
+  PluginToolbar,
+  PluginContextMenu,
+  PluginSettings,
+  PluginStatusBar,
+  PluginManager,
+  ProgressOverlay,
+} from './components/index.js';
+
+export type {
+  PluginPanelProps,
+  PluginToolbarProps,
+  PluginContextMenuProps,
+  PluginSettingsProps,
+  PluginStatusBarProps,
+  PluginManagerProps,
+  ProgressOverlayProps,
+} from './components/index.js';
+
+// Re-export React hooks
+export {
+  usePlugins,
+  usePluginPanels,
+  usePluginCommands,
+  usePluginAnnotations,
+} from './hooks/index.js';
+
+export type {
+  UsePluginsResult,
+  PanelInfo,
+  UsePluginCommandsResult,
+  UsePluginAnnotationsResult,
+} from './hooks/index.js';
