@@ -1,0 +1,21 @@
+{
+  "id": "hello-world",
+  "name": "Hello World",
+  "version": "0.1.0",
+  "description": "A minimal example Readest plugin",
+  "author": "Readest Contributors",
+  "license": "MIT",
+
+  "sdk": ">=0.1.0",
+
+  "main": "./dist/index.js",
+
+  "permissions": [],
+
+  "commands": [
+    {
+      "id": "hello-world.greet",
+      "title": "Hello World: Greet"
+    }
+  ]
+}

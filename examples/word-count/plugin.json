@@ -1,0 +1,35 @@
+{
+  "id": "word-count",
+  "name": "Word Count",
+  "version": "0.1.0",
+  "description": "Displays word count statistics for the current book and chapter",
+  "author": "Readest Contributors",
+  "license": "MIT",
+
+  "sdk": ">=0.1.0",
+
+  "main": "./dist/index.js",
+
+  "permissions": [
+    "book:read",
+    "chapter:read",
+    "ui:panel",
+    "ui:toolbar"
+  ],
+
+  "commands": [
+    {
+      "id": "word-count.showStats",
+      "title": "Word Count: Show Stats"
+    }
+  ],
+
+  "panels": [
+    {
+      "id": "word-count.stats",
+      "title": "Word Count",
+      "icon": "hash",
+      "location": "sidebar"
+    }
+  ]
+}
