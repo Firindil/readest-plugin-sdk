@@ -79,3 +79,16 @@ export type {
   ProgressReporter,
   CommandInfo,
 } from './types/index.js';
+
+// Re-export utilities
+export {
+  DisposableCollection,
+  ALL_PERMISSIONS,
+  isValidPermission,
+  hasPermission,
+  checkPermissions,
+  validateManifest,
+  findAvailablePort,
+} from './utils/index.js';
+
+export type { ValidationResult } from './utils/index.js';
