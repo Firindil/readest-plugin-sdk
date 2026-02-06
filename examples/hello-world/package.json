@@ -1,0 +1,19 @@
+{
+  "name": "@readest-plugins/hello-world",
+  "version": "0.1.0",
+  "description": "Minimal example Readest plugin",
+  "main": "./dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "lint": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@readest/plugin-sdk": "workspace:*"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.0"
+  },
+  "license": "MIT"
+}
